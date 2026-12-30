@@ -1,0 +1,7 @@
+{
+    "name": "useinsider/reserved",
+    "description": "Placeholder package that reserves the useinsider vendor name. It contains no code. Do not install it.",
+    "type": "metapackage",
+    "license": "proprietary",
+    "homepage": "https://useinsider.com"
+}
